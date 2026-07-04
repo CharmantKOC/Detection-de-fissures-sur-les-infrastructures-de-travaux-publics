@@ -1,0 +1,14 @@
+# Donnees brutes 
+dataset/
+data/
+*.zip
+
+# Dossier de travail de l'entrainement (checkpoints intermediaires, logs de test locaux)
+# Le MODELE FINAL A PARTAGER ne vit pas ici, mais dans le dossier model/ (voir README)
+
+# Fichiers Python standards
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
